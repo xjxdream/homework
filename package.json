@@ -1,0 +1,14 @@
+{
+  "name": "hy-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Node.js CLI AI assistant project for the HY task submission",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/assistant.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "^1.7.0"
+  }
+}
